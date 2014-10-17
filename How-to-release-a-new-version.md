@@ -28,7 +28,6 @@ Before releasing, ensure that you're on the master branch.  Run all tests and en
 ### Upgrade Notes
 
 (anything special that needs to be called out)
-```
 
 1. Update Fuel CDN.
 
