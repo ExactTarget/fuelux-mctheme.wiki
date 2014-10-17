@@ -1,6 +1,5 @@
 * Number of commits should be equal to the number of features being added. Generally, limit commits to a few per pull request, so that the pull request can be focused.
-* Please use the imperative verb in commits.
-    * _Best: Add | Bad: Added | Bad: Adding_
+* Please use the imperative verb in commits. Preference of "add" over "added" and "adding."
 * Capitalize the first word and any proper nouns.
 * Limit length of commit to 50 characters. 
 * Periods are not needed at the end.
