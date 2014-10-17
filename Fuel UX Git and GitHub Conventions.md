@@ -12,3 +12,4 @@
 * Capitalize the first word and any proper nouns.
 * Limit length first line of commit to 50 characters. 
 * Periods are not needed at the end.
+* Even if you have push rights, do not merge your own pull requests.
