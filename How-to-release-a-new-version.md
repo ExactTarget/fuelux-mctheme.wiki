@@ -1,0 +1,36 @@
+Before releasing, ensure that you're on the master branch.  Run all tests and ensure that they pass with `grunt`. 
+
+1. Update the version number in package.json
+    ```
+    {major}.{minor}.{bugfix}
+    ```
+1. Run `grunt` on master to generate dist folder. Use `release x.x.x` as commit message. Then push to master.
+
+1. Create tag locally. `git tag -a x.x.x`. Publish tag to Github: `git push origin --tags`
+
+1. Fix GitHub issue tracker to know about the release
+      * Create a milestone in GitHub for the NEXT version.
+      * Move any open tickets for released version to the next version.
+      * Mark the milestone as closed.
+
+1. Write Github [release notes](https://github.com/exacttarget/fuelux-mctheme/tags) for the tag, using this template:
+
+[Commit History](https://github.com/exacttarget/fuelux-mctheme/compare/x.x.x...x.x.x) | [Milestone](https://github.com/exacttarget/fuelux-mctheme/issues?q=milestone:x.x.x)
+
+(and anything important about this release)
+
+### New Features and improvements
+
+(#ticketnumber and a human-readable description of the ticket, usually the ticket title. If the ticket title doesn't make sense, either edit the ticket directly, or provide an alternative title here)
+
+##  Bug Fixes
+
+### Upgrade Notes
+
+(anything special that needs to be called out)
+```
+
+1. Update Fuel CDN.
+
+1. Announce
+  * Tweet via @ETfuel account
