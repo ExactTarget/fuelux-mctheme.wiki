@@ -6,7 +6,7 @@
 * Periods are not needed at the end.
 * Modify pull request generated defaults to reflect entire pull request. This title may be used in the release notes.
     * _Bad: Button group updated_
-    * _Better: Button group font changed_
+    * _Better: Button group font updated_
     * _Best: Button group's large button font weight decreased_
 * Pull request from your own fork.
 * Work on [approved for work](https://github.com/ExactTarget/fuelux-mctheme/labels/approved%20for%20work) issues or work "experimentally" with the possibility that the pull request may need to be discussed and modified.
