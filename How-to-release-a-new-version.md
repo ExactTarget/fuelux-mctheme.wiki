@@ -24,7 +24,7 @@ Before releasing, ensure that you're on the master branch.  Run all tests and en
 Write Github [release notes](https://github.com/exacttarget/fuelux-mctheme/tags) for the tag, using this template:
 
 - Pull Requests within milestone
-    - https://github.com/exacttarget/fuelux-mctheme/issues?q=milestone:x.x.x+is:pr
+    - `https://github.com/exacttarget/fuelux-mctheme/issues?q=milestone:x.x.x+is:pr`
 
 (and anything important about this release)
 
