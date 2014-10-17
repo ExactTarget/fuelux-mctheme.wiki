@@ -1,9 +1,10 @@
-* Please use the active verb in commits (not past, nor continuous).
-    * Best: Add 
-    * Bad: Added
-    * Bad: Adding
-* Modify pull request generated defaults to reflect entire pull request.
-    * Bad: Button Group updated
-    * Better: Button Group font changed
-    * Best: Button Group Large Button Font Weight Decreased
+* Please use the active present verb in commits (not past tense, nor continuous tense).
+    * _Best: Add | OK: Added | OK: Adding_
+* Modify pull request generated defaults to reflect entire pull request. This title may be used in the release notes.
+    * _Bad: Button group updated_
+    * _Better: Button group font changed_
+    * _Best: Button group large button font weight decreased_
 * Pull request from your own fork.
+* Only work on [approved for work](https://github.com/ExactTarget/fuelux-mctheme/labels/approved%20for%20work) issues or work "experimentally" with the possibility that the pull request may need to be discussed and modified.
+* Ask for clarification if anything is uncertain or you are unfamiliar with the library. This will allow the maintainers to know what shouldn't be assumed. Some issue may be stubs without any direction.
+* Assign yourself or asked to be assigned an issue before working on it.
