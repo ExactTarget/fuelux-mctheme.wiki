@@ -1,4 +1,4 @@
-* Number of commits should be equal to the number of features being added. Generally, limit commits to a few per pull request, so that the pull request can be focused.
+* Limit commits to as few per pull request as sensible, so that the pull request can be focused.
 * Mention the issue number in pull request or pull request number within the issue.
 * Assign yourself or asked to be assigned an issue before working on it.
 * Modify pull request generated defaults to reflect entire pull request. This title may be used in the release notes.
