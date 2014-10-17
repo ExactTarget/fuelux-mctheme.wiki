@@ -1,5 +1,5 @@
 * Limit commits to as few per pull request as sensible, so that the pull request can be focused.
-* Mention the issue number in pull request or pull request number within the issue.
+* Mention the issue number in the pull request or pull request number within the issue.
 * Assign yourself or asked to be assigned an issue before working on it.
 * Modify pull request generated defaults to reflect entire pull request. This title may be used in the release notes.
     * _Bad: Button group updated_
