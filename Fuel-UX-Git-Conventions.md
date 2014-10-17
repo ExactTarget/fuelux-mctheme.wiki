@@ -4,6 +4,7 @@
 * Capitalize the first word and any proper nouns.
 * Limit length of commit to 50 characters. 
 * Periods are not needed at the end.
+* Mention the issue number in pull request or pull request number within the issue.
 * Modify pull request generated defaults to reflect entire pull request. This title may be used in the release notes.
     * _Bad: Button group updated_
     * _Better: Button group font updated_
