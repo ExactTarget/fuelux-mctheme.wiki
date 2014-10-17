@@ -11,5 +11,5 @@
     * _Best: Button group's large button font weight decreased_
 * Pull request from your own fork.
 * Work on [approved for work](https://github.com/ExactTarget/fuelux-mctheme/labels/approved%20for%20work) issues or work "experimentally" with the possibility that the pull request may need to be discussed and modified.
-* Ask for clarification if anything is uncertain or you are unfamiliar with the library. This will allow the maintainers to know what shouldn't be assumed. Some issues may be stubs without any direction.
+* Ask for clarification if anything is uncertain or you are unfamiliar with the library. This will allow the maintainers to know what shouldn't be assumed and will help the whole community. Some issues may be stubs without any direction.
 * Assign yourself or asked to be assigned an issue before working on it.
