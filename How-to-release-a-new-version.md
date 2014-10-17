@@ -8,12 +8,20 @@ Before releasing, ensure that you're on the master branch.  Run all tests and en
 
 1. Create tag locally. `git tag -a x.x.x`. Publish tag to Github: `git push origin --tags`
 
+1. Write release notes (see below).
+
 1. Fix GitHub issue tracker to know about the release
       * Create a milestone in GitHub for the NEXT version.
       * Move any open tickets for released version to the next version.
       * Mark the milestone as closed.
 
-1. Write Github [release notes](https://github.com/exacttarget/fuelux-mctheme/tags) for the tag, using this template:
+1. Update Fuel CDN.
+
+1. Announce
+  * Tweet via @ETfuel account
+
+##Release Notes
+Write Github [release notes](https://github.com/exacttarget/fuelux-mctheme/tags) for the tag, using this template:
 
 [Commit History](https://github.com/exacttarget/fuelux-mctheme/compare/x.x.x...x.x.x) | [Milestone](https://github.com/exacttarget/fuelux-mctheme/issues?q=milestone:x.x.x)
 
@@ -23,13 +31,8 @@ Before releasing, ensure that you're on the master branch.  Run all tests and en
 
 (#ticketnumber and a human-readable description of the ticket, usually the ticket title. If the ticket title doesn't make sense, either edit the ticket directly, or provide an alternative title here)
 
-##  Bug Fixes
+###  Bug Fixes
 
 ### Upgrade Notes
 
 (anything special that needs to be called out)
-
-1. Update Fuel CDN.
-
-1. Announce
-  * Tweet via @ETfuel account
