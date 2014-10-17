@@ -4,7 +4,7 @@ Before releasing, ensure that you're on the master branch.  Run all tests and en
     ```
     {major}.{minor}.{bugfix}
     ```
-1. Run `grunt` on master to generate dist folder. Use `release x.x.x` as commit message. Then push to master.
+1. Run `grunt` on master to generate `dist` folder. Visually check that `dist` file banners have the new version. Use `release x.x.x` as commit message. Then push to master.
 
 1. Create tag locally. `git tag -a x.x.x`. Publish tag to Github: `git push origin --tags`
 
