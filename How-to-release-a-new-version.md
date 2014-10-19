@@ -1,9 +1,9 @@
 Before releasing, ensure that you're on the master branch.  Run all tests and ensure that they pass with `grunt`. 
 
-1. Update the *package version number* and *any dependencies' versions* in package.json
-    ```
-    {major}.{minor}.{bugfix}
-    ```
+1. Update the package.json using semver `{major}.{minor}.{bugfix}`
+    - *this package version number* 
+    - *any of its dependencies' versions*
+
 1. Run `grunt` on master to generate `dist` folder. Visually check that `dist` file banners have the new version. Use `release x.x.x` as commit message.
 
 1. Upload contents of `dist` folder to Fuel CDN server.
