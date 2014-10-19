@@ -16,7 +16,7 @@ Before releasing, ensure that you're on the master branch.  Run all tests and en
 
 1. Write release notes (see below).
 
-1. Update [Marketing Theme documentation](http://getfuelux.com/mctheme/) found in Fuel UX's `gh-pages` branch.
+1. Update [Marketing Cloud Theme documentation](http://getfuelux.com/mctheme/) found in Fuel UX's `gh-pages` branch.
 
 1. Fix GitHub issue tracker to know about the release
       * Create a milestone in GitHub for the NEXT version.
