@@ -6,7 +6,7 @@ Before releasing, ensure that you're on the master branch.  Run all tests and en
     ```
 1. Run `grunt` on master to generate `dist` folder. Visually check that `dist` file banners have the new version. Use `release x.x.x` as commit message.
 
-1. Update Fuel CDN.
+1. Upload contents of `dist` folder to Fuel CDN server.
 
 1. Update links to files in README.
 
@@ -15,6 +15,8 @@ Before releasing, ensure that you're on the master branch.  Run all tests and en
 1. Create tag locally. `git tag -a x.x.x`. Publish tag to Github: `git push origin x.x.x`
 
 1. Write release notes (see below).
+
+1. Update [Marketing Theme documentation](http://getfuelux.com/mctheme/) found in Fuel UX's `gh-pages` branch.
 
 1. Fix GitHub issue tracker to know about the release
       * Create a milestone in GitHub for the NEXT version.
