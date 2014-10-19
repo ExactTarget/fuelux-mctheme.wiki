@@ -36,7 +36,9 @@ Write Github [release notes](https://github.com/exacttarget/fuelux-mctheme/tags)
 
 ### New Features and improvements
 
-(#ticketnumber and a human-readable description of the ticket, usually the ticket title. If the ticket title doesn't make sense, either edit the ticket directly, or provide an alternative title here)
+(#ticketnumber and a human-readable description of the pull request, usually the pull request title. If the ticket title doesn't make sense, either edit the ticket directly, or provide an alternative title here. Be sure to include the name of the controls modified at the end in brackets.)
+
+    #700 - deselected and selected events added [tree] 
 
 ###  Bug Fixes
 
