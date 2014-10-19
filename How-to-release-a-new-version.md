@@ -1,6 +1,6 @@
 Before releasing, ensure that you're on the master branch.  Run all tests and ensure that they pass with `grunt`. 
 
-1. Update the package version number and any dependencies' versions in package.json
+1. Update the *package version number* and *any dependencies' versions* in package.json
     ```
     {major}.{minor}.{bugfix}
     ```
