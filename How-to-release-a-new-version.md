@@ -8,7 +8,7 @@ Before releasing, ensure that you're on the master branch.  Run all tests and en
 
 1. Upload contents of `dist` folder to Fuel CDN server.
 
-1. Update links to files in README.
+1. Update links to files in README and DETAILS (if it exists).
 
 1. Push to master.
 
