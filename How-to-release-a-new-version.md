@@ -1,21 +1,25 @@
-Before releasing, ensure that you're on the master branch.  Run all tests and ensure that they pass with `grunt`. 
+1. Update GitHub issue tracker for release.
+      * Create a milestone in GitHub for the next version.
+      * Bump any open tickets to the next version.
+      * Mark the current release milestone as closed.
 
-1. Update the package.json using semver `{major}.{minor}.{bugfix}`
-    - *this package version number* 
-    - *any of its dependencies' versions*
+1. Ensure that you are in the `master` branch.
 
-1. Run `grunt` on master to generate `dist` folder. Visually check that `dist` file banners have the new version. Use `release x.x.x` as commit message.
+1. Run `grunt bump:patch` or `grunt bump:minor` to update the `package.json` and `bower.json` using semver.
 
-1. Upload contents of `dist` folder to Fuel CDN server.
+1. Run `grunt release`. This will build the `dist` folder. update version numbers within markdown files.
 
-1. Update links to files in README and DETAILS (if it exists).
+1. Visually check that `dist` file banners have the new version and commit. Use `release x.x.x` as commit message.
 
-1. Push to master.
+1. Upload contents of `dist` folder to Fuel CDN server via FTP.
 
-1. Create tag locally. `git tag -a x.x.x`. Publish tag to Github: `git push origin x.x.x`
+1. Push to `origin:master`.
+
+1. Checkout current major.x branch (example: 3.x) and merge master branch into it, then push changes to `origin`.
+
+1. Create tag locally. `git tag -a x.x.x -m 'vx.x.x'`. Publish tag to Github: `git push origin x.x.x`. The tag commit should exist in the major.x branch.
 
 1. Write release notes (see below).
-
 1. Update [Marketing Cloud Theme documentation](http://getfuelux.com/mctheme/) found in Fuel UX's `gh-pages` branch.
 
 1. Fix GitHub issue tracker to know about the release
