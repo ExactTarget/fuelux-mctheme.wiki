@@ -15,7 +15,7 @@
 1. Upload contents of `dist` folder to Fuel CDN server via FTP.
 
 1. `git tag -a x.x.x -m 'vx.x.x' && git push origin x.x.x`
-      * The tagged commit should be in the major.x branch only. Create and publish tag. 
+      * The tagged commit should be in the release branch only. Create and publish tag. 
 
 1. Write release notes (see below).
 1. Update [Marketing Cloud Theme documentation](http://getfuelux.com/mctheme/) found in Fuel UX's `gh-pages` branch.
