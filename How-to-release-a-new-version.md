@@ -3,7 +3,9 @@
 
 1. `git checkout master && git pull origin master`
 
-1. `git checkout 1.x && git merge master`
+1. `git checkout 1.x && git pull origin:1.x`
+
+1. `git merge master`
 
 1. `grunt bump && grunt release` or `grunt bump:minor && grunt release`.
       * Updates the `package.json` and `bower.json` using semver. This will build the `dist` folder and update version numbers within markdown files. Visually check that `dist` file banners have the new version and commit. 
