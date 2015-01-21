@@ -11,12 +11,11 @@
       * Updates the `package.json` and `bower.json` using semver. This will build the `dist` folder and update version numbers within markdown files. Visually check that `dist` file banners have the new version and commit. 
 
 1. `git add dist && git add *.md && git add *.json && git commit -m 'release x.x.x'`
-      * The tagged commit should exist in the major.x branch.
 
 1. Upload contents of `dist` folder to Fuel CDN server via FTP.
 
 1. `git tag -a x.x.x -m 'vx.x.x' && git push origin x.x.x`
-      * Create tag and publish tag to Github. 
+      * The tagged commit should be in the major.x branch only. Create and publish tag. 
 
 1. Write release notes (see below).
 1. Update [Marketing Cloud Theme documentation](http://getfuelux.com/mctheme/) found in Fuel UX's `gh-pages` branch.
