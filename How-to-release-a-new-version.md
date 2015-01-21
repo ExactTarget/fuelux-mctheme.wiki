@@ -11,7 +11,7 @@
       * Updates the `package.json` and `bower.json` using semver. This will build the `dist` folder and update version numbers within markdown files. Visually check that `dist` file banners have the new version and commit. 
 
 1. `git add dist && git add *.md && git add *.json && git commit -m 'release x.x.x'`
-      * The tag commit should exist in the major.x branch.
+      * The tagged commit should exist in the major.x branch.
 
 1. Upload contents of `dist` folder to Fuel CDN server via FTP.
 
