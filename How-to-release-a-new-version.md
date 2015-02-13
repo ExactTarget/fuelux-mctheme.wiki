@@ -21,7 +21,7 @@
 1. Update [Marketing Cloud Theme documentation](http://getfuelux.com/mctheme/) found in Fuel UX's `gh-pages` branch.
 
 1. Announce
-  * Tweet via @ETfuel account
+  * Tweet via @FuelUX account
 
 ##Release Notes
 Write Github [release notes](https://github.com/exacttarget/fuelux-mctheme/tags) for the tag, using this template:
