@@ -14,7 +14,7 @@
 
 1. Upload contents of `dist` folder to Fuel CDN server via FTP.
 
-1. `git tag -a x.x.x -m 'vx.x.x' && git push origin x.x.x`
+1. `git tag -a x.x.x -m 'vx.x.x' && git push upstream x.x.x`
       * The tagged commit should be in the release branch only. Create and publish tag. 
 
 1. Write release notes (see below).
