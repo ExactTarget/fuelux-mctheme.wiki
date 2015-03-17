@@ -1,6 +1,6 @@
 1. Create issue for change logs titled `change log for x.x.x` assigned to version
 
-1. Start writing release notes (see below).
+1. Start writing release notes ([see below](https://github.com/ExactTarget/fuelux-mctheme/wiki/How-to-release-a-new-version#release-notes)).
 
 1. **Update GitHub issue tracker for release.**
       * Create a milestone in GitHub for the next version. Bump any open tickets to the next version. Mark the current release milestone as closed.
@@ -24,7 +24,7 @@
 1. `git checkout master && git merge 1.x && git push upstream master`
   * should be a clean fast-forward
 
-1. Finish release notes (see below).
+1. Finish release notes ([see below](https://github.com/ExactTarget/fuelux-mctheme/wiki/How-to-release-a-new-version#release-notes)).
 
 1. Update [Marketing Cloud Theme documentation](http://getfuelux.com/mctheme/) found in Fuel UX's `gh-pages` branch.
 
