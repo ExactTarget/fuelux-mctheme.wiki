@@ -1,9 +1,9 @@
 1. **Update GitHub issue tracker for release.**
       * Create a milestone in GitHub for the next version. Bump any open tickets to the next version. Mark the current release milestone as closed.
 
-1. `git checkout master && git pull origin master`
+1. `git checkout master && git pull upstream master`
 
-1. `git checkout 1.x && git pull origin:1.x`
+1. `git checkout 1.x && git pull upstream:1.x`
 
 1. `git merge master`
 
