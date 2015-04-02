@@ -35,7 +35,7 @@ If we make sure the padding for buttons is only 6px, the filter drop down will l
 
 If we make sure the tallest item in the group has the 6px, the buttons will almost always end up with way more than 6px.
 
-There are screenshots avaialable at the [actual issue page][3].
+There are screenshots available at the [actual issue page][3].
 
 
 
