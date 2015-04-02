@@ -35,7 +35,36 @@ If we make sure the padding for buttons is only 6px, the filter drop down will l
 
 If we make sure the tallest item in the group has the 6px, the buttons will almost always end up with way more than 6px.
 
-There are screenshots available at the [actual issue page][3].
+There are screenshots avaialable at the [actual issue page][3].
+
+
+### Wizard Styling ([view issue][4])
+_Still needs researched_.
+
+### Tree Hover State Styling ([view issue][5])
+_Still needs researched_.
+
+
+### Update Plackard Blue ([view issue][6])
+_Still needs researched_.
+
+### Datepicker Calendar Styling Update ([view issue][7])
+_Still needs researched_.
+
+### Selectlist and Combobox Selected Text and Button Hover State  ([view issue][8])
+_Still needs researched_.
+
+### Increase Checkbox Inline Highlight Padding ([view issue][9])
+_Still needs researched_.
+
+### Checkbox And Radio: Hover, Focus, Disabled Style ([view issue][10])
+_Still needs researched_.
+
+### Reduce Drop Shadow For Buttons ([view issue][11])
+_Still needs researched_.
+
+### Sync Checkbox and Radio Button "Custom" Style with "No JavaScript" Style ([view issue][12])
+_Still needs researched_.
 
 
 
@@ -51,4 +80,12 @@ There are screenshots available at the [actual issue page][3].
   [1]: https://github.com/ExactTarget/fuelux-mctheme/labels/Confirmed%20Bug "issues in the fuelux-mctheme project"
   [2]: https://github.com/ExactTarget/fuelux-mctheme/issues/215
   [3]: https://github.com/ExactTarget/fuelux-mctheme/issues/215#issuecomment-88156732
-
+  [4]: https://github.com/ExactTarget/fuelux-mctheme/issues/214
+  [5]: https://github.com/ExactTarget/fuelux-mctheme/issues/213
+  [6]: https://github.com/ExactTarget/fuelux-mctheme/issues/212
+  [7]: https://github.com/ExactTarget/fuelux-mctheme/issues/210
+  [8]: https://github.com/ExactTarget/fuelux-mctheme/issues/209
+  [9]: https://github.com/ExactTarget/fuelux-mctheme/issues/208
+  [10]: https://github.com/ExactTarget/fuelux-mctheme/issues/207
+  [11]: https://github.com/ExactTarget/fuelux-mctheme/issues/206
+  [12]: https://github.com/ExactTarget/fuelux-mctheme/issues/205
