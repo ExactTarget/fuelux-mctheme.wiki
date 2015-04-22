@@ -1,30 +1,38 @@
-1. Create issue for change logs titled `change log for x.x.x` assigned to version
+[optional] Update dependencies to latest version and test build process: 
 
-1. Start writing release notes ([see below](https://github.com/ExactTarget/fuelux-mctheme/wiki/How-to-release-a-new-version#release-notes)).
+##How to release
 
-1. **Update GitHub issue tracker for release.**
-      * Create a milestone in GitHub for the next version. Bump any open tickets to the next version. Mark the current release milestone as closed.
+1. Write release notes (see below). `github_changelog_generator --no-author --unreleased-only --compare-link`
 
-1. `git checkout master && git pull upstream master`
+1. Update GitHub issue tracker for release. Use clear, obvious language for pull request titles. Modify if necessary.
+      * Create a milestone in GitHub for the next version.
+      * Bump any open tickets to the next version.
+      * Mark the current release milestone as closed.
 
-1. `git checkout 1.x && git pull upstream:1.x`
-
-1. `git merge master`
-
-1. `grunt release` or `grunt release --minor`
-      * Updates the `package.json` and `bower.json` using semver. This will build the `dist` folder and update version numbers within markdown files. Visually check that `dist` file banners have the new version and commit. 
+1. `git checkout master && git pull origin master && git checkout 1.x && git pull origin 1.x && git merge master && grunt release` (or `--minor`)
+      * Checkout master
+      * Pull master branch from origin
+      * Checkout 1.x (stable branch)
+      * Pull 1.x branch from origin
+      * Merge local master into local 1.x
+      * Updates the `package.json`, `bower.json`, and markdown files with the version. This will build the `dist` folder.
 
 1. `git add dist && git add *.md && git add *.json && git commit -m 'release x.x.x'`
+      * Check `dist` files visually to make sure comment banners have correct release version listed, and that `*.min` files are minified as expected.
 
-1. Upload contents of `dist` folder to Fuel CDN server via FTP.
+1. `git add dist README.md DETAILS.md bower.json package.json && git commit -m 'release x.x.x' && git tag -a x.x.x -m 'vx.x.x'`
+      * Add modified release files. 
+      * Commit with version number
+      * Add version tag
 
-1. `git tag -a x.x.x -m 'vx.x.x' && git push upstream x.x.x`
-      * The tagged commit should be in the release branch only. Create and publish tag. 
+1. Push to origin `git push origin 1.x`.
 
-1. `git checkout master && git merge 1.x && git push upstream master`
-  * should be a clean fast-forward
+1. `git push origin x.x.x && git push origin 1.x:master && git checkout master && git pull origin master`
+      * Publish tag to Github. The tag commit should exist in the major.x branch.
+      * Push 1.x to master if nothing new has been merged in
+      * Return to starting place locally
 
-1. Finish release notes ([see below](https://github.com/ExactTarget/fuelux-mctheme/wiki/How-to-release-a-new-version#release-notes)).
+1. Upload contents of `dist` folder to Fuel CDN server via SFTP: `mv dist x.x.x && scp -i ~/.ssh/fuelcdn -r x.x.x/ [user@domain]:/[id]/fuelux-mctheme/`
 
 1. Update [Marketing Cloud Theme documentation](http://getfuelux.com/mctheme/) found in Fuel UX's `gh-pages` branch.
 
