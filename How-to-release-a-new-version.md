@@ -1,6 +1,6 @@
-[optional] Update dependencies to latest version and test build process: 
-
 ##How to release
+
+Update dependencies to latest version and test build process: 
 
 1. Write release notes (see below). `github_changelog_generator --no-author --unreleased-only --compare-link`
 
