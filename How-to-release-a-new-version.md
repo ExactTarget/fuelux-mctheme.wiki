@@ -30,7 +30,7 @@ Update dependencies to latest version and test build process:
       * Push 1.x to master if nothing new has been merged in
       * Return to starting place locally
 
-1. Upload contents of `dist` folder to Fuel CDN server via SFTP: `mv dist x.x.x && scp -i ~/.ssh/fuelcdn -r x.x.x/ [user@domain]:/[id]/fuelux-mctheme/`
+1. Upload contents of `dist` folder to Fuel CDN server via SFTP: `mv dist x.x.x && scp -i ~/.ssh/fuelcdn -r x.x.x/ [user@domain]:/[id]/fuelux-mctheme/ && mv x.x.x dist`
 
 1. Update [Marketing Cloud Theme documentation](http://getfuelux.com/mctheme/) found in Fuel UX's `gh-pages` branch.
 
