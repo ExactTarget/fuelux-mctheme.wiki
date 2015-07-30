@@ -17,7 +17,7 @@ Update dependencies to latest version and test build process:
       * Merge local master into local 1.x
       * Updates the `package.json`, `bower.json`, and markdown files with the version. This will build the `dist` folder.
 
-1. `git add dist README.md DETAILS.md bower.json package.json && git commit -m 'release x.x.x' && git tag -a x.x.x -m 'vx.x.x'`
+1. `git add dist README.md bower.json package.json && git commit -m 'release x.x.x' && git tag -a x.x.x -m 'vx.x.x'`
       * Add modified release files. 
       * Commit with version number
       * Add version tag
