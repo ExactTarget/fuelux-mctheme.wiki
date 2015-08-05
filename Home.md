@@ -9,4 +9,3 @@ Link to Fuel UX library's [Contributing to Fuel UX](https://github.com/ExactTarg
 [Set up a bower link within mctheme to current version of fuelux](https://oncletom.io/2013/live-development-bower-component/)
 - Go to Fuel UX directory and "bower link"
 - Go to mctheme directory and "bower link fuelux"
-Thank you @chriscorwin
