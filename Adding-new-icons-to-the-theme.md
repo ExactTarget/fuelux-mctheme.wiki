@@ -1,3 +1,5 @@
+### For designers
+
 - [Download Zip](https://github.com/ExactTarget/fuelux-mctheme) the entire Marketing Cloud Theme.
 - Locate the core source file for example: `icons/source-art/fuelux-mctheme-icons-20px.ai`
 - Put each icon on a different layer.
