@@ -4,3 +4,4 @@
 - Locate the core source file for example: `icons/source-art/fuelux-mctheme-icons-20px.ai`
 - Put each icon on a different layer.
 - Name icons using hyphens. Be descriptive of what the icon is--not it's semantic use.
+- Email source to aligned UXA engineer to create icons for theme.
