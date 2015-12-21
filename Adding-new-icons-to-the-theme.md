@@ -4,4 +4,5 @@
 - Locate the core source file for example: `icons/source-art/fuelux-mctheme-icons-20px.ai`
 - Put each icon on a different layer.
 - Name icons using hyphens. Be descriptive of what the icon is--not it's semantic use.
+- All non-square icons need a 20px x 20px transparent square grouped with them.
 - Email source to aligned UXA engineer to create icons for theme.
