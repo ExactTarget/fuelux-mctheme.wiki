@@ -31,6 +31,9 @@ Update dependencies to latest version and test build process:
       * Return to starting place locally
 
 1. Upload contents of `dist` folder to Fuel CDN server via SFTP: `mv dist x.x.x && scp -i ~/.ssh/fuelcdn -r x.x.x/ [user@domain]:/[id]/fuelux-mctheme/ && mv x.x.x dist`
+      `[id]` = number in `folder` variable in FUEL_CDN.yml file
+      `[user` = value of `user` variable in FUEL_CDN.yml file
+      `domain]` = value of `server` variable in FUEL_CDN.yml file
 
 1. Run `npm publish` using the fuelux profile.
 
