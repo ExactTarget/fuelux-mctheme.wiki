@@ -37,8 +37,6 @@ Update dependencies to latest version and test build process:
 
 1. Run `npm publish` using the fuelux profile.
 
-1. Update [Marketing Cloud Theme documentation](http://getfuelux.com/mctheme/) found in Fuel UX's `gh-pages` branch.
-
 1. Announce
   * Tweet via @FuelUX account
 
