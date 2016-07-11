@@ -9,7 +9,7 @@ Update dependencies to latest version and test build process:
       * Bump any open tickets to the next version.
       * Mark the current release milestone as closed.
 
-1. `git checkout master && git pull origin master && git checkout 1.x && git pull origin 1.x && git merge master && grunt release` (or `--minor`)
+1. By default `grunt release` will bump the version as a bugfix x.x.x+1. Add `--minor` to bump to the next minor release. `git checkout master && git pull origin master && git checkout 1.x && git pull origin 1.x && git merge master && grunt release` (or `--minor`)
       * Checkout master
       * Pull master branch from origin
       * Checkout 1.x (stable branch)
